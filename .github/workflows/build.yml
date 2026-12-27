@@ -10,8 +10,10 @@ jobs:
           distribution: temurin
           java-version: 8
       - run: chmod +x gradlew
+        working-directory: stands
       - run: ./gradlew build
+        working-directory: stands
       - uses: actions/upload-artifact@v6
         with:
           name: mod-jar
-          path: build/libs/*.jar
+          path: stands/build/libs/*.jar
