@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="GNU GPL v3.0"
+[[mods]]
+modId="rotpthree"
+version="${file.jarVersion}"
+displayName="RotP: Hollow Point Stands"
+credits="StandoByte (addon template)"
+authors="You"
+description='''Don't Stop Me, Laminar Flow and Supersonic.'''
+[[dependencies.rotpthree]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.rotpthree]]
+    modId="jojo"
+    mandatory=true
+    versionRange="[0.2.2,0.3)"
+    ordering="AFTER"
+    side="BOTH"

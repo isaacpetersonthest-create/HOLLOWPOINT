@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:apple"
+    }
+  ],
+  "result": {
+    "item": "jojo:stand_disc",
+    "nbt": "{Stand:{StandType:\"rotpthree:dont_stop_me\"},display:{Lore:['{\"text\":\"hollow point\"}']}}"
+  }
+}

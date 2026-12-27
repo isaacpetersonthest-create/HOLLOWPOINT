@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:dirt"
+    }
+  ],
+  "result": {
+    "item": "jojo:stand_disc",
+    "nbt": "{Stand:{StandType:\"rotpthree:laminar_flow\"},display:{Lore:['{\"text\":\"hollow point\"}']}}"
+  }
+}
