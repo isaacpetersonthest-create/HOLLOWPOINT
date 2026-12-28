@@ -6,7 +6,7 @@ import com.github.standobyte.jojo.action.Action;
 import com.github.standobyte.jojo.action.stand.StandAction;
 import com.github.standobyte.jojo.init.power.stand.ModStandsInit;
 import com.github.standobyte.jojo.power.impl.stand.stats.StandStats;
-import com.github.standobyte.jojo.power.impl.stand.type.NoManifestationStandType;
+import com.github.standobyte.jojo.power.impl.stand.type.NoSummonStandType;
 import com.github.standobyte.jojo.power.impl.stand.type.StandType;
 
 import net.minecraftforge.fml.RegistryObject;
@@ -68,9 +68,9 @@ public class Stands {
     static final RegistryObject<StandAction> RED_MODE = add("ss_red_mode",
             () -> new Move(b().cooldown(10), (u, p, t) -> Abilities.toggle(u, "red"), null));
 
-    private static NoManifestationStandType.Builder<StandStats> stand(int color,
+    private static NoSummonStandType.Builder<StandStats> stand(int color,
             double power, double speed, double range, double durability, double precision) {
-        return new NoManifestationStandType.Builder<StandStats>()
+        return new NoSummonStandType.Builder<StandStats>()
                 .color(color)
                 .storyPartName(ModStandsInit.PART_3_NAME)
                 .defaultStats(StandStats.class, new StandStats.Builder()
