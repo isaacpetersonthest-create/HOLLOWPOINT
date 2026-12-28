@@ -9,8 +9,8 @@ import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.player.ServerPlayerEntity;
 
 /** A Stand worn on the user's body: no separate Stand entity. */
-public class WornStandType extends NoManifestationStandType<StandStats> {
-
+public class WornStandType extends NoSummonStandType<StandStats> {
+    
     public WornStandType(Builder<StandStats> builder) {
         super(builder);
     }
